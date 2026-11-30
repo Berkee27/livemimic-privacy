@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveMimic - Gizlilik Politikası / Privacy Policy</title>
+  <meta name="description" content="Fake Live Stream: LiveMimic Resmi Gizlilik Politikası ve Veri Güvenliği Beyanı / Official Privacy Policy & Data Safety Declaration">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0B0E14;
+      --card-bg: #141923;
+      --card-border: #232B3E;
+      --text-main: #F1F4F9;
+      --text-muted: #8E9BAE;
+      --accent: #6366F1;
+      --accent-light: #818CF8;
+      --accent-glow: rgba(99, 102, 241, 0.18);
+      --success: #10B981;
+      --success-bg: rgba(16, 185, 129, 0.12);
+      --warning: #F59E0B;
+      --warning-bg: rgba(245, 158, 11, 0.12);
+      --badge-bg: #1E2638;
+      --badge-text: #BAC7D5;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 80px;
+    }
+
+    /* Top Navigation / Lang Switcher Bar */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 18px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #6366F1, #EC4899);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      color: #fff;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--card-border);
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: var(--font-sans);
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+
+    .lang-btn:hover:not(.active) {
+      color: var(--text-main);
+    }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(180deg, rgba(99, 102, 241, 0.12) 0%, rgba(20, 25, 35, 0.8) 100%);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      margin-bottom: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50px;
+      right: -50px;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(236, 72, 153, 0.2) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      color: var(--accent-light);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      color: #FFFFFF;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 16px;
+      max-width: 720px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--card-border);
+    }
+
+    .meta-item {
+      font-size: 13px;
+    }
+
+    .meta-label {
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      color: var(--text-main);
+      font-weight: 600;
+      font-family: var(--font-mono);
+      word-break: break-all;
+    }
+
+    /* Content Cards */
+    section {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      padding: 26px 28px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s ease;
+    }
+
+    section:hover {
+      border-color: rgba(99, 102, 241, 0.35);
+    }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--accent-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+
+    p {
+      color: #C8D2DF;
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 10px 0 16px 22px;
+      color: #C8D2DF;
+    }
+
+    li {
+      margin-bottom: 8px;
+      padding-left: 4px;
+    }
+
+    strong {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .highlight-box {
+      background: rgba(99, 102, 241, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 16px 0;
+      color: #D3D8E5;
+      font-size: 14px;
+    }
+
+    .alert-success {
+      background: var(--success-bg);
+      border-left: 3px solid var(--success);
+      padding: 14px 18px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 16px 0;
+      color: #A7F3D0;
+      font-size: 14px;
+    }
+
+    .alert-warning {
+      background: var(--warning-bg);
+      border-left: 3px solid var(--warning);
+      padding: 14px 18px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 16px 0;
+      color: #FDE68A;
+      font-size: 14px;
+    }
+
+    /* Data Safety Table */
+    .table-container {
+      overflow-x: auto;
+      margin: 16px 0;
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--badge-bg);
+      color: #FFFFFF;
+      padding: 12px 14px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--card-border);
+      color: #D3D8E5;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .badge-no {
+      background: rgba(239, 68, 68, 0.15);
+      color: #FCA5A5;
+      border: 1px solid rgba(239, 68, 68, 0.3);
+    }
+
+    .badge-yes {
+      background: rgba(16, 185, 129, 0.15);
+      color: #6EE7B7;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+
+    .badge-local {
+      background: rgba(59, 130, 246, 0.15);
+      color: #93C5FD;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+    }
+
+    a {
+      color: var(--accent-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #FFFFFF;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    /* Language toggling logic */
+    .content-en {
+      display: none;
+    }
+
+    body.lang-en .content-tr {
+      display: none;
+    }
+
+    body.lang-en .content-en {
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 24px 20px;
+      }
+      .hero h1 {
+        font-size: 24px;
+      }
+      section {
+        padding: 20px 18px;
+      }
+      .top-bar {
+        padding: 10px 14px;
+      }
+      .meta-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Top Navigation Bar -->
+    <header class="top-bar">
+      <a href="#" class="brand">
+        <div class="brand-icon">LM</div>
+        <span>LiveMimic</span>
+      </a>
+      <div class="lang-switch" role="tablist" aria-label="Language switch">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ======================================================== -->
+    <!-- TURKISH CONTENT                                         -->
+    <!-- ======================================================== -->
+    <div class="content-tr">
+      <div class="hero">
+        <div class="hero-badge">Resmi Gizlilik Bildirimi</div>
+        <h1>Fake Live Stream: LiveMimic Gizlilik Politikası</h1>
+        <p>
+          Bu gizlilik politikası, <strong>Fake Live Stream: LiveMimic</strong> mobil uygulamasının veri işleme prensiplerini, kullanıcı gizliliğine verdiği önemi ve Google Play Geliştirici Politikaları kapsamındaki Veri Güvenliği taahhütlerini açıklar.
+        </p>
+        <div class="meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Uygulama Adı</span>
+            <span class="meta-value">Fake Live Stream: LiveMimic</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Paket Tanımlayıcı</span>
+            <span class="meta-value">com.berkekilcik.livemimic</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Geliştirici</span>
+            <span class="meta-value">Berke Kılçık</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">İletişim & Gizlilik E-Postası</span>
+            <span class="meta-value">berkekilcik277@gmail.com</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Yürürlük Tarihi</span>
+            <span class="meta-value">30 Kasım 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <section>
+        <h2><span class="num">1</span> Uygulamanın Niteliği ve Simülasyon Şeffaflığı</h2>
+        <p>
+          LiveMimic, kullanıcıların kamera önü deneyimlerini prova etmesi, canlı yayın dinamiğini güvenli bir ortamda test etmesi ve kişisel yayıncılık alıştırmaları yapması amacıyla tasarlanmış bağımsız bir <strong>canlı yayın simülatörüdür</strong>.
+        </p>
+        <div class="highlight-box">
+          <strong>Önemli Bildirim:</strong> LiveMimic herhangi bir sosyal medya ağına (TikTok, Instagram, YouTube vb.) gerçek canlı yayın iletmez. Ekranda görüntülenen izleyici sayaçları, izleyici isimleri, sohbet yorumları, emojiler, hediyeler ve bağışlar tamamen kullanıcının cihazı üzerinde algoritmik olarak üretilen kurgusal simülasyonlardır. Simülasyon içerisindeki sanal elmas, jeton veya puanların <strong>hiçbir maddi ve finansal karşılığı yoktur</strong>.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span> Kamera Erişimi ve Görüntü İşleme</h2>
+        <p>
+          LiveMimic, Android işletim sistemi tarafından sağlanan <code>android.permission.CAMERA</code> iznini talep edebilir. Bu iznin kapsamı ve kullanımı aşağıdaki kesin kurallara tabidir:
+        </p>
+        <ul>
+          <li><strong>Yalnızca Yerel Önizleme:</strong> Kamera erişimi, yalnızca yayın simülasyonu esnasında cihaz ekranında anlık olarak ayna/önizleme görüntüsü oluşturmak için kullanılır.</li>
+          <li><strong>Sıfır Kayıt ve Sıfır Depolama:</strong> Kamera görüntüsü kesinlikle video veya fotoğraf dosyası olarak kaydedilmez, cihaz galerisine yazılmaz ve önbellek dosyalarına dönüştürülmez.</li>
+          <li><strong>Ağ Aktarımı Yoktur:</strong> Kamera kareleri hiçbir harici sunucuya, üçüncü tarafa veya bulut hizmetine iletilmez; internet üzerinden aktarılmaz.</li>
+          <li><strong>İsteğe Bağlı Kullanım:</strong> Kamera izni zorunlu değildir. Kullanıcı izin vermediği takdirde simülasyon kamerasız modda (profil görseli ile) kesintisiz devam eder.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span> Mikrofon ve Ses Kaydı</h2>
+        <p>
+          LiveMimic uygulaması <strong>mikrofon izni talep etmez</strong>. <code>RECORD_AUDIO</code> izni uygulama paketinden kalıcı olarak engellenmiş ve çıkarılmıştır. Uygulama ortam seslerini veya kullanıcı sesini hiçbir şekilde dinlemez, kaydetmez veya işlemez.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span> Yerel Olarak Saklanan Veriler ve Sıfırlama</h2>
+        <p>
+          LiveMimic uzaktan üyelik veya hesap açma gerektirmez (kullanıcı hesabı sistemi bulunmamaktadır). Uygulama tercihleri ve çalışma verileri münhasıran kullanıcının kendi cihazında yerel depolama alanı (AsyncStorage) üzerinde tutulur:
+        </p>
+        <ul>
+          <li><strong>Yayıncı Takma Adı:</strong> Kullanıcının uygulama içerisinde serbestçe belirlediği yerel yayıncı adı.</li>
+          <li><strong>Profil Görseli:</strong> Kullanıcının cihaz galerisinden isteğe bağlı seçtiği profil görselinin yerel dosya yolu (uygulama korumalı kum havuzunda tutulur).</li>
+          <li><strong>Simülasyon Ayarları:</strong> Seçilen senaryo formatı, yayın başlığı, renk teması, yorum akış hızı ve izleyici aralığı sınırları.</li>
+          <li><strong>Simülasyon İstatistikleri:</strong> Toplam prova süresi, tepe izleyici rekoru, simüle edilen beğeni ve hediye sayaçları.</li>
+          <li><strong>Lisans Durum Önbelleği:</strong> Pro özelliklerin etkinleştirilme durumu.</li>
+        </ul>
+        <div class="alert-success">
+          <strong>Verilerinizi Kalıcı Olarak Silme Hakkı:</strong> Uygulama içindeki <em>Ayarlar &rarr; Yerel verileri sıfırla</em> butonuna dokunarak veya Android <em>Uygulama Bilgileri &rarr; Depolama &rarr; Verileri Temizle</em> adımıyla cihazınızdaki tüm kayıtları tek seferde ve kalıcı olarak silebilirsiniz.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span> Uygulama İçi Satın Alma (Google Play Billing)</h2>
+        <p>
+          LiveMimic, isteğe bağlı olarak tek seferlik ömür boyu Pro sürüm yükseltmesi sunar (<code>livemimic_pro_lifetime</code>).
+        </p>
+        <ul>
+          <li>Tüm finansal işlemler, ödeme bilgileri, kredi kartı ve banka kartı güvenliği doğrudan <strong>Google Play In-App Billing</strong> altyapısı ve Google LLC tarafından yönetilir.</li>
+          <li>Geliştirici veya LiveMimic uygulaması hiçbir zaman kullanıcının kredi kartı, banka hesabı veya tam fatura adresine erişemez, bunları göremez veya saklayamaz.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span> Satın Alma Doğrulama Sunucusu ve Sahtecilik Önleme</h2>
+        <p>
+          Kullanıcılarımızın satın aldığı Pro özelliklerin güvenle etkinleştirilmesi, satın alma makbuzlarının çalınmasını/tekrar kullanılmasını (receipt replay fraud) engellemek ve cihaz değiştirildiğinde Pro hakkının geri yüklenebilmesi amacıyla güvenli bir doğrulama arka ucu işletilmektedir:
+        </p>
+        <ul>
+          <li><strong>Doğrulama Uç Noktası:</strong> Google Cloud Run üzerinde barındırılan güvenli servis (<code>https://livemimic-billing-34524613984.europe-west3.run.app</code>).</li>
+          <li><strong>Aktarılan Asgari Veri:</strong> Satın alma veya geri yükleme işlemi yapıldığında yalnızca uygulama paket adı (<code>com.berkekilcik.livemimic</code>), ürün kimliği, Google Play tarafından üretilen şifreli <code>purchaseToken</code>, sipariş kimliği (varsa) ve tek kullanımlık rastgele işlem kodu (nonce) HTTPS üzerinden sunucuya iletilir.</li>
+          <li><strong>Doğrulama ve Saklama:</strong> Sunucumuz Google Play Developer API ile iletişim kurarak makbuzun geçerliliğini teyit eder. Çift harcamayı ve yetkisiz token kullanımını önlemek amacıyla onaylanan işlem özeti (hash) Google Cloud Storage (GCS) üzerindeki özel erişimli depolama alanında tutulur.</li>
+          <li><strong>Amaç Sınırlılığı:</strong> Bu veriler yalnızca satın alma teyidi, lisans teslimi ve sahtecilik önleme amacıyla işlenir. Kesinlikle reklam, kullanıcı profilleme, davranışsal izleme veya ticari pazarlama amacıyla kullanılmaz veya üçüncü şahıslara satılmaz.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span> Üçüncü Taraf SDK'lar, Reklamlar ve İzleyiciler</h2>
+        <ul>
+          <li><strong>Reklam Ağı Yoktur:</strong> Uygulama içerisinde hiçbir reklam ağı (AdMob, Unity Ads, AppLovin vb.) bulunmamaktadır. Reklam kimliği (Advertising ID) toplanmaz.</li>
+          <li><strong>Davranışsal Analiz Aracı Yoktur:</strong> Uygulama harici üçüncü taraf davranışsal analiz veya izleme kütüphaneleri (Firebase Analytics, AppsFlyer, Adjust, Facebook SDK vb.) içermez.</li>
+          <li><strong>Bileşen Açıklaması:</strong> Uygulama Expo ve React Native açık kaynak ekosistemi üzerinde geliştirilmiştir. <code>expo-camera</code> yerel kütüphanesi Google ML Kit barkod tarama alt bağımlılıklarını paket halinde içerebilmektedir; ancak LiveMimic içerisinde barkod tarama işlevi çağrılmaz ve kullanılmaz.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span> Çocukların Gizliliği (COPPA & KVKK)</h2>
+        <p>
+          LiveMimic genel kitleye hitap eden bir simülasyon uygulamasıdır ve 13 yaşın (veya kullanıcının ikamet ettiği ülkedeki asgari yasal yaşın) altındaki çocukları hedeflememektedir. Uygulamamız bilerek çocuklardan kişisel bilgi toplamaz. Eğer bir ebeveyn veya vasi çocuğunun izinsiz olarak bilgi paylaştığını düşünüyorsa, geliştirici iletişim e-postası üzerinden bizimle irtibata geçebilir; söz konusu veriler derhal sistemlerimizden arındırılacaktır.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">9</span> Veri Güvenliği ve Şifreleme</h2>
+        <p>
+          Kullanıcı verilerinin bütünlüğü ve gizliliği en yüksek teknik standartlarla korunmaktadır:
+        </p>
+        <ul>
+          <li>Uygulama ile Google Cloud Run arka ucu arasındaki tüm ağ trafiği <strong>TLS 1.3 / HTTPS</strong> protokolü ile aktarım sırasında şifrelenir.</li>
+          <li>Doğrulama sunucumuz Google Cloud Platform'un uluslararası güvenlik sertifikalarına (ISO/IEC 27001, SOC 1/2/3) sahip Avrupa veri merkezinde (europe-west3) konumlandırılmıştır.</li>
+          <li>Sunucu düzeyinde replay saldırılarını önlemek için HMAC-SHA256 ve atomik koşullu işlem kontrolleri uygulanmaktadır.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">10</span> Google Play Veri Güvenliği Özeti (Data Safety Matrix)</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Veri Türü</th>
+                <th>Cihazda İşlenme</th>
+                <th>Harici Toplama</th>
+                <th>Paylaşım</th>
+                <th>Kullanım Amacı</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kamera (Görüntü)</strong></td>
+                <td><span class="badge badge-local">Evet (Anlık Önizleme)</span></td>
+                <td><span class="badge badge-no">Hayır (0 Kayıt)</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td>Yalnızca anlık ayna önizlemesi; kaydedilmez, iletilmez.</td>
+              </tr>
+              <tr>
+                <td><strong>Mikrofon (Ses)</strong></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td>Mikrofon izni kalıcı olarak engellenmiştir.</td>
+              </tr>
+              <tr>
+                <td><strong>Kişisel Bilgiler (Ad/Avatar)</strong></td>
+                <td><span class="badge badge-local">Evet (AsyncStorage)</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td>Yalnızca yerel cihazda simülasyon görünümü için.</td>
+              </tr>
+              <tr>
+                <td><strong>Finansal Bilgiler (Kart/Banka)</strong></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td>Ödemeler %100 Google Play Billing tarafından yürütülür.</td>
+              </tr>
+              <tr>
+                <td><strong>Satın Alma Makbuzu (Token)</strong></td>
+                <td><span class="badge badge-local">Evet</span></td>
+                <td><span class="badge badge-yes">Evet (HTTPS Doğrulama)</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td>Yalnızca Pro lisans doğrulama ve sahtecilik önleme.</td>
+              </tr>
+              <tr>
+                <td><strong>Reklam / Analiz Verisi</strong></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td><span class="badge badge-no">Hayır</span></td>
+                <td>Reklam ve davranışsal analiz SDK'sı bulunmamaktadır.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">11</span> Kullanıcı Hakları ve İletişim</h2>
+        <p>
+          6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa Genel Veri Koruma Yönetmeliği (GDPR) kapsamında kullanıcılarımız aşağıdaki haklara sahiptir:
+        </p>
+        <ul>
+          <li>Hangi verilerin işlendiğini öğrenme ve bilgi talep etme hakkı.</li>
+          <li>Yerel verilerini dilediği an uygulama içinden sıfırlama hakkı.</li>
+          <li>Kamera izinlerini işletim sistemi ayarlarından dilediği an açma/kapatma hakkı.</li>
+          <li>Sunucu üzerindeki satın alma teyit kaydının durumu hakkında bilgi alma ve silinmesini talep etme hakkı.</li>
+        </ul>
+        <p>
+          Gizlilik politikamıza ilişkin tüm soru, öneri ve talepleriniz için doğrudan geliştirici ile irtibata geçebilirsiniz:
+        </p>
+        <p>
+          <strong>Geliştirici:</strong> Berke Kılçık<br>
+          <strong>E-Posta:</strong> <a href="mailto:berkekilcik277@gmail.com">berkekilcik277@gmail.com</a><br>
+          <strong>Web Gizlilik Adresi:</strong> <a href="https://berkee27.github.io/livemimic-privacy/">https://berkee27.github.io/livemimic-privacy/</a>
+        </p>
+      </section>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- ENGLISH CONTENT                                          -->
+    <!-- ======================================================== -->
+    <div class="content-en">
+      <div class="hero">
+        <div class="hero-badge">Official Privacy Statement</div>
+        <h1>Fake Live Stream: LiveMimic Privacy Policy</h1>
+        <p>
+          This Privacy Policy outlines how <strong>Fake Live Stream: LiveMimic</strong> processes information, respects user privacy, and adheres to Google Play Developer Policies and Data Safety requirements.
+        </p>
+        <div class="meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Application Name</span>
+            <span class="meta-value">Fake Live Stream: LiveMimic</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Package Identifier</span>
+            <span class="meta-value">com.berkekilcik.livemimic</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Developer</span>
+            <span class="meta-value">Berke Kılçık</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Contact & Inquiries</span>
+            <span class="meta-value">berkekilcik277@gmail.com</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Effective Date</span>
+            <span class="meta-value">November 30, 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <section>
+        <h2><span class="num">1</span> Nature of Service & Simulation Transparency</h2>
+        <p>
+          LiveMimic is an independent live streaming simulation application designed for rehearsal, camera confidence training, and personal practice.
+        </p>
+        <div class="highlight-box">
+          <strong>Important Disclosure:</strong> LiveMimic does NOT broadcast or transmit live video to any external social media platform (such as TikTok, Instagram, YouTube, etc.). All viewer counts, commenter profiles, chat messages, emojis, reactions, and gifts displayed on screen are 100% algorithmically generated local simulations. Virtual diamonds, coins, or badges within the simulation hold <strong>zero real-world monetary or cashout value</strong>.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span> Camera Access & Frame Handling</h2>
+        <p>
+          LiveMimic may request the <code>android.permission.CAMERA</code> permission. Its usage is strictly bound by the following principles:
+        </p>
+        <ul>
+          <li><strong>Real-Time Preview Only:</strong> Camera access is used exclusively to project a live mirror/preview feed on your device screen during simulation sessions.</li>
+          <li><strong>Zero Recording & Zero Gallery Access:</strong> No video frames or photos are recorded, stored in persistent files, or saved to your device photo gallery.</li>
+          <li><strong>No Network Transmission:</strong> Camera frames are processed strictly in volatile device memory and are NEVER uploaded, streamed, or transmitted over the internet or to external servers.</li>
+          <li><strong>Optional Permission:</strong> Camera access is completely optional. If denied, simulations run smoothly in camera-free mode using your selected avatar.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span> Microphone & Audio</h2>
+        <p>
+          LiveMimic <strong>does not request or access microphone permissions</strong>. The <code>RECORD_AUDIO</code> permission is permanently blocked and omitted from the Android build manifest. We do not listen to, record, or process any audio.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span> Locally Stored Data & Data Deletion</h2>
+        <p>
+          LiveMimic does not operate user accounts, cloud profiles, or logins. All user preferences and operational metrics are stored strictly on your local device via <code>AsyncStorage</code>:
+        </p>
+        <ul>
+          <li><strong>Broadcaster Nickname:</strong> Custom name chosen by the user for on-screen rehearsal.</li>
+          <li><strong>Profile Avatar:</strong> Local file URI of the image selected by the user from device media (stored in the app's sandboxed storage).</li>
+          <li><strong>Simulation Preferences:</strong> Broadcast scenario selection, title, visual theme, viewer range limits, and comment delivery speed.</li>
+          <li><strong>Session Statistics:</strong> Total rehearsal time, peak viewer count record, simulated likes tally, and simulated gifts count.</li>
+          <li><strong>Pro License Cache:</strong> Local cached entitlement state.</li>
+        </ul>
+        <div class="alert-success">
+          <strong>Your Right to Erasure:</strong> You can permanently wipe all locally stored data at any time by tapping <em>Settings &rarr; Reset Local Data</em> inside the app, or via Android <em>App Info &rarr; Storage &rarr; Clear Data</em>.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span> In-App Purchases (Google Play Billing)</h2>
+        <p>
+          LiveMimic offers an optional lifetime Pro upgrade (<code>livemimic_pro_lifetime</code>).
+        </p>
+        <ul>
+          <li>All payment card processing, bank authorization, and financial transactions are executed securely by <strong>Google Play In-App Billing</strong> (Google LLC).</li>
+          <li>The developer and the application never access, see, or store your credit card numbers, bank credentials, or billing addresses.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span> Purchase Verification Backend & Anti-Fraud Protection</h2>
+        <p>
+          To reliably deliver Pro features, prevent receipt replay fraud, and enable seamless purchase restoration across reinstallations, LiveMimic operates a secure verification backend:
+        </p>
+        <ul>
+          <li><strong>Verification Endpoint:</strong> Hosted on Google Cloud Run (<code>https://livemimic-billing-34524613984.europe-west3.run.app</code>).</li>
+          <li><strong>Transmitted Payload:</strong> When purchasing or restoring Pro, the app transmits only the package name (<code>com.berkekilcik.livemimic</code>), product ID, Google-generated purchase token, order ID (if available), and a one-time anti-replay nonce over secure HTTPS.</li>
+          <li><strong>Verification & Storage:</strong> Our server queries the Google Play Developer API to authenticate the purchase. To prevent duplicate token use, hashed purchase token records are archived in access-controlled Google Cloud Storage (GCS) buckets.</li>
+          <li><strong>Strict Purpose Limitation:</strong> This data is processed strictly for purchase validation, entitlement fulfillment, and fraud defense. It is NEVER used for behavioral profiling, advertising, cross-app tracking, or sold to third parties.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span> Third-Party Libraries, Ads & Trackers</h2>
+        <ul>
+          <li><strong>Zero Advertising SDKs:</strong> The application contains NO advertising SDKs (e.g., AdMob, Unity, AppLovin). Advertising ID is never collected.</li>
+          <li><strong>Zero Behavioral Analytics Trackers:</strong> No third-party behavioral analytics or marketing trackers (e.g., Firebase Analytics, AppsFlyer, Adjust, Facebook SDK) are integrated.</li>
+          <li><strong>Open Source Runtime:</strong> Built on the Expo SDK 54 / React Native framework. Standard camera packages include bundled Google ML Kit barcode binaries; however, barcode scanning APIs are not invoked or utilized by LiveMimic.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span> Children's Privacy (COPPA & Global Standards)</h2>
+        <p>
+          LiveMimic is designed for a general audience and is not directed at children under the age of 13 (or under 16 in the European Economic Area). We do not knowingly solicit or collect personal information from children. If you believe a minor has submitted personal information, please reach out via email so we can promptly take corrective action.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">9</span> Data Security & Transport Encryption</h2>
+        <p>
+          We employ robust technical safeguards to secure application interactions:
+        </p>
+        <ul>
+          <li>All network traffic with Cloud Run verification servers and Google APIs is enforced via <strong>TLS 1.3 / HTTPS</strong> in-transit encryption.</li>
+          <li>Cloud Run services are hosted in enterprise Google Cloud Platform data centers in Frankfurt, Germany (europe-west3).</li>
+          <li>HMAC-SHA256 signature verification and atomic conditional checks protect against replay attacks.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">10</span> Google Play Data Safety Summary</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Processed Locally</th>
+                <th>Collected / Uploaded</th>
+                <th>Shared with 3rd Parties</th>
+                <th>Declared Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Camera (Photos/Videos)</strong></td>
+                <td><span class="badge badge-local">Yes (Live Preview)</span></td>
+                <td><span class="badge badge-no">No (Zero Storage)</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td>On-screen mirror preview only; never recorded or transmitted.</td>
+              </tr>
+              <tr>
+                <td><strong>Audio (Microphone)</strong></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td>Microphone permission is blocked and removed.</td>
+              </tr>
+              <tr>
+                <td><strong>Personal Info (Name/Avatar)</strong></td>
+                <td><span class="badge badge-local">Yes (AsyncStorage)</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td>Client-side custom rehearsal display only.</td>
+              </tr>
+              <tr>
+                <td><strong>Financial Info (Credit Card)</strong></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td>100% processed and guarded by Google Play Billing.</td>
+              </tr>
+              <tr>
+                <td><strong>Purchase History (Receipt Token)</strong></td>
+                <td><span class="badge badge-local">Yes</span></td>
+                <td><span class="badge badge-yes">Yes (HTTPS Verification)</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td>Pro feature entitlement verification and fraud prevention.</td>
+              </tr>
+              <tr>
+                <td><strong>Advertising / Analytics Data</strong></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td><span class="badge badge-no">No</span></td>
+                <td>Zero ad SDKs or third-party behavioral trackers.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">11</span> User Rights & Developer Contact</h2>
+        <p>
+          Under GDPR, CCPA, and applicable global privacy laws, you have the right to inspect, delete, or restrict the processing of your data:
+        </p>
+        <ul>
+          <li>You can delete all local application data at any time via in-app settings.</li>
+          <li>You can manage or revoke camera permissions at any time through Android System Settings.</li>
+          <li>For questions regarding purchase verification records, you may contact the developer directly with your Google Play Order ID.</li>
+        </ul>
+        <p>
+          <strong>Developer:</strong> Berke Kılçık<br>
+          <strong>Email:</strong> <a href="mailto:berkekilcik277@gmail.com">berkekilcik277@gmail.com</a><br>
+          <strong>Official Web Policy:</strong> <a href="https://berkee27.github.io/livemimic-privacy/">https://berkee27.github.io/livemimic-privacy/</a>
+        </p>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Berke Kılçık &bull; Fake Live Stream: LiveMimic &bull; Tüm Hakları Saklıdır / All Rights Reserved</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      if (lang === 'en') {
+        document.body.classList.add('lang-en');
+        document.getElementById('btn-en').classList.add('active');
+        document.getElementById('btn-tr').classList.remove('active');
+        document.documentElement.lang = 'en';
+      } else {
+        document.body.classList.remove('lang-en');
+        document.getElementById('btn-tr').classList.add('active');
+        document.getElementById('btn-en').classList.remove('active');
+        document.documentElement.lang = 'tr';
+      }
+    }
+
+    // Auto-detect browser language if English
+    (function() {
+      const userLang = navigator.language || navigator.userLanguage;
+      if (userLang && userLang.toLowerCase().startsWith('en')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
